@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-brand: #ff00ff;
+  --color-accent: #00ffff;
+  --color-surface-low: rgba(0, 0, 0, 0.4);
+  --color-surface-mid: rgba(255, 255, 255, 0.05);
+  --color-surface-high: rgba(255, 255, 255, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white selection:bg-brand/30;
+    font-family: var(--font-sans);
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-surface-low backdrop-blur-xl border border-surface-high rounded-2xl;
+  }
+  
+  .glass-card {
+    @apply bg-surface-mid backdrop-blur-lg border border-surface-high rounded-3xl p-6 transition-all duration-300;
+  }
+
+  .neon-text {
+    text-shadow: 0 0 10px var(--color-brand), 0 0 20px var(--color-brand);
+  }
+
+  .neon-border {
+    box-shadow: 0 0 15px rgba(255, 0, 255, 0.4);
+  }
+}
+
+.canvas-layer {
+  @apply absolute inset-0 w-full h-full pointer-events-none;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}

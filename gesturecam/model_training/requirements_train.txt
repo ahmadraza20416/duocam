@@ -1,0 +1,10 @@
+torch==2.3.0
+torchvision==0.18.0
+numpy==1.26.4
+opencv-python-headless==4.9.0.80
+albumentations==1.4.3
+tqdm==4.66.2
+onnx==1.16.0
+onnxsim==0.4.36
+tensorboard==2.16.2
+python-dotenv==1.0.1

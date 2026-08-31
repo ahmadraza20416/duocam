@@ -1,0 +1,4 @@
+https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmenter/float16/latest/selfie_segmenter.task 404
+https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmentation/float16/latest/selfie_segmentation.task 404
+https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass/float16/latest/selfie_multiclass.task 404
+https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float16/latest/selfie_multiclass_256x256.task 404
